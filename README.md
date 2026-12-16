@@ -6,7 +6,8 @@ The SwiftCart Sales Analytics Project was conducted to analyse sales performance
 
 The analysis provided actionable insights to support strategic business decisions and improve sales performance across products, customer segments, locations, and sales channels.
 
-<img width="1019" height="454" alt="image" src="https://github.com/user-attachments/assets/29b508ed-4126-4e25-83af-153001e73b76" />
+<img width="585" height="302" alt="image" src="https://github.com/user-attachments/assets/1bb705d7-2ebb-4f53-aa92-6e37adc1ea19" />
+
 
 
 ## Problem Statement
@@ -63,7 +64,7 @@ Areas requiring operational improvements and strategic investment.
 
 ## Key findings
 
-<img width="1016" height="450" alt="image" src="https://github.com/user-attachments/assets/4d5d902a-918f-4840-8b58-a8434742e2d6" />
+<img width="1019" height="454" alt="image" src="https://github.com/user-attachments/assets/29b508ed-4126-4e25-83af-153001e73b76" />
 
 **Insights**
 -Sales exhibit seasonal fluctuations, with stronger performance around March and the year-end holiday period.
