@@ -59,7 +59,8 @@ Customer purchasing patterns and segment contributions.
 Sales trends across locations and sales channels.
 Areas requiring operational improvements and strategic investment.
 
-## Key findings
+## Key findings & Insights
+
 <img width="1016" height="450" alt="image" src="https://github.com/user-attachments/assets/4d5d902a-918f-4840-8b58-a8434742e2d6" />
 
 -Sales exhibit seasonal fluctuations, with stronger performance around March and the year-end holiday period.
@@ -76,9 +77,8 @@ Areas requiring operational improvements and strategic investment.
 
 <img width="1155" height="299" alt="image" src="https://github.com/user-attachments/assets/bb7bab68-11e9-4464-8461-9bddc17fdf24" />
 
-<img width="681" height="90" alt="image" src="https://github.com/user-attachments/assets/daae4bb2-0de3-4893-989a-6ee6a327940a" />
-
 **Recommended Management Actions**
+
 -Increase inventory and marketing investments before peak months. Launch promotional campaigns during weaker months, especially April.
 
 -Expand high-performing electronics product lines while improving marketing and assortment strategies for lower-revenue categories such as Groceries.
@@ -89,5 +89,5 @@ Areas requiring operational improvements and strategic investment.
 
 -Investigate demand, pricing, logistics, and competition in weaker cities.
 
-<img width="2519" height="299" alt="image" src="https://github.com/user-attachments/assets/59b4c8d1-dee5-404b-a145-ba908aa32431" />
+
 
