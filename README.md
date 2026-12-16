@@ -46,11 +46,11 @@ Determine which digital channels contribute most significantly to revenue genera
 Operational Performance Evaluation
 
 ## Tools Used
-Microsoft Excel
-Power Query
-PivotTables
-PivotCharts
-Interactive Dashboard
+Microsoft Excel|
+Power Query|
+PivotTables|
+PivotCharts|
+Interactive Dashboard|
 Data Visualisation Techniques
 
 ## Outcomes
