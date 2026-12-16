@@ -75,7 +75,7 @@ Areas requiring operational improvements and strategic investment.
 
 -Ibadan, Portharcourt and Abeokuta are the best performing cities while, Benin city and Ilorin are the weakest.
 
-<img width="1155" height="299" alt="image" src="https://github.com/user-attachments/assets/bb7bab68-11e9-4464-8461-9bddc17fdf24" />
+
 
 **Recommended Management Actions**
 
