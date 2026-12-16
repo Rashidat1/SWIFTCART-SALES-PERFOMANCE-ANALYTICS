@@ -1,4 +1,4 @@
-##SwiftCart Sales-Performance Analytics
+## SwiftCart Sales-Performance Analytics
 
 ## Introduction
 
@@ -6,7 +6,8 @@ The SwiftCart Sales Analytics Project was conducted to analyse sales performance
 
 The analysis provided actionable insights to support strategic business decisions and improve sales performance across products, customer segments, locations, and sales channels.
 
-<img width="582" height="302" alt="image" src="https://github.com/user-attachments/assets/bb086d7e-2825-41e8-9ca5-04eed32f1e91" />
+<img width="1019" height="454" alt="image" src="https://github.com/user-attachments/assets/29b508ed-4126-4e25-83af-153001e73b76" />
+
 
 ## Problem Statement
 
@@ -25,6 +26,7 @@ Remove duplicate records and unnecessary blank entries.
 Identify and handle missing or null values.
 Validate date fields and detect data inconsistencies.
 Create derived fields such as Order Validity, Order Month, and Delivery Time for improved analysis.
+
 **Sales Performance Analysis**
 Determine total sales revenue and overall business performance.
 Analyse sales performance across product categories.
@@ -33,8 +35,8 @@ Identify top-performing products and highest sales-volume items.
 Measure sales distribution across categories and products.
 Customer Behaviour Analysis
 Assess sales contributions from different customer segments.
-Identify customer groups generating the highest revenue and order volume.
 Understand purchasing behaviour to support customer retention strategies.
+
 **Channel and Location Analysis**
 Evaluate the effectiveness of different sales channels.
 Compare sales performance across cities and markets.
@@ -69,12 +71,7 @@ Areas requiring operational improvements and strategic investment.
 
 -Returning customers contribute over half of total revenue.
 
--Corporate customers have the highest average ratings.
-
--Returning customers also generate the highest number of service issues.
-
 -Ibadan, Portharcourt and Abeokuta are the best performing cities while, Benin city and Ilorin are the weakest.
-
 
 
 **Recommended Management Actions**
@@ -89,5 +86,7 @@ Areas requiring operational improvements and strategic investment.
 
 -Investigate demand, pricing, logistics, and competition in weaker cities.
 
+## Conclusion
+The dashboard reveals that Electronics is the strongest-performing category, Returning customers generate the majority of revenue and Mobile App and WhatsApp are the leading sales channels. 
 
 
