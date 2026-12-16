@@ -90,5 +90,5 @@ Areas requiring operational improvements and strategic investment.
 
 ## Conclusion
 The dashboard reveals that Electronics is the strongest-performing category, Returning customers generate the majority of revenue and Mobile App and WhatsApp are the leading sales channels. 
-
+SwiftCart should investigate demand, pricing, logistics, and competition in weaker-performing locations, while maintaining adequate stock of top-selling products and strengthening the sales channels that generate the highest revenue.
 
