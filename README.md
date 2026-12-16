@@ -61,10 +61,11 @@ Customer purchasing patterns and segment contributions.
 Sales trends across locations and sales channels.
 Areas requiring operational improvements and strategic investment.
 
-## Key findings & Insights
+## Key findings
 
 <img width="1016" height="450" alt="image" src="https://github.com/user-attachments/assets/4d5d902a-918f-4840-8b58-a8434742e2d6" />
 
+**Insights**
 -Sales exhibit seasonal fluctuations, with stronger performance around March and the year-end holiday period.
 
 -Electronics dominates both revenue and volume, making it the company's most important category.
