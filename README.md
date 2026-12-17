@@ -73,7 +73,7 @@ Areas requiring operational improvements and strategic investment.
 
 -Returning customers contribute over half of total revenue.
 
--Portharcourt, Ibadan and Abeokuta are the best performing cities while, Benin city and Ilorin are the weakest.
+-Portharcourt, Ibadan and Kaduna are the best performing cities while, Benin city and Ilorin are the weakest.
 
 
 **Recommended Management Actions**
