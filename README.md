@@ -66,7 +66,7 @@ Areas requiring operational improvements and strategic investment.
 
 <img width="1019" height="454" alt="image" src="https://github.com/user-attachments/assets/29b508ed-4126-4e25-83af-153001e73b76" />
 
-**Insights**
+
 -Sales exhibit seasonal fluctuations, with stronger performance around March and the year-end holiday period.
 
 -Electronics dominates both revenue and volume, making it the company's most important category.
