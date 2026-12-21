@@ -119,3 +119,4 @@ Sales performance varies across the different sales channels. The Mobile App gen
 A noticeable relationship between delivery performance and customer ratings was observed. Orders that are successfully delivered tend to have higher customer ratings, while delayed, pending, or returned orders tend to have lower ratings. This suggests that good delivery performance contributes to better customer satisfaction.
 Marketplace has the highest cancellation rate among the major sales channels at 7.31 %, while Instagram has the highest return rate among the major channels at 3.94%. Although Store shows a 21.43% return rate, it is based on only l4 orders and should be interpreted cautiously.
 
+delivery performance issues are concentrated in cities such as Lagos, Ibadan, Abuja, and Ilorin
