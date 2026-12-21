@@ -15,12 +15,12 @@ The analysis provided actionable insights to support strategic business decision
 The primary objectives of this project were to:
 
 **Data Preparation**
+
 Clean and transform raw sales data to ensure accuracy and consistency.
 
 Remove duplicate records and unnecessary blank entries.
 
 Identify and handle missing or null values.
-
 
 Validate date fields and detect data inconsistencies.
 
@@ -38,7 +38,7 @@ Identify top-performing products and highest sales-volume items.
 
 Measure sales distribution across categories and products.
 
-Customer Behaviour Analysis
+**Customer Behaviour Analysis**
 
 Assess sales contributions from different customer segments.
 
@@ -53,8 +53,6 @@ Compare sales performance across cities and markets.
 Identify high-performing and underperforming locations.
 
 Determine which digital channels contribute most significantly to revenue generation.
-
-Operational Performance Evaluation.
 
 ## Tools Used
 Microsoft Excel
